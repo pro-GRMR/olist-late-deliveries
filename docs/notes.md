@@ -7,3 +7,7 @@
 6. DISTINCT
 7. ORDER BY
 8. LIMIT/OFFSET
+
+# Difference between = and is for NULL
+
+"= NULL" and "is NULL" are different. NULL is unknown and the result to "= NULL" is also unknown so where returns no values.
